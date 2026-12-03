@@ -1,17 +1,17 @@
-x = "wajahat"
-y = 'wajahat'
+x = "momna"
+y = 'momna'
 print(x)
 print(y)
 # Single line string
-x = "wajahat"
+x = "momna"
 # Multilines string
-z = '''my name is wajahat 
-and whats your name brother where 
+z = '''my name is momna 
+and whats your name sister where 
 are you from '''
 print(z)
 
 # Strings are Arrays(indexing like arrays)
-a = "Wajahat Ali"
+a = "momna"
 print(a[1])
 
 # Looping through the string
@@ -19,7 +19,7 @@ print(a[1])
 for x in "Orange":
   print(x)
 # String length
-a = "Wajahat Ali"
+a = "Momna Zulfiqar"
 print(len(a))
 
 # Check string 

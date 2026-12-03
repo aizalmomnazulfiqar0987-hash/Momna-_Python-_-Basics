@@ -47,56 +47,56 @@ print(x[-1])
 
 # access tuples item through range of indexes
 
-x = ("banana" , "orange" , "apple" , "mangoes" , "wajahat" , "ali" , "opera-mini" , "pandas" , "series")
+x = ("banana" , "orange" , "apple" , "mangoes" , "momna" , "zulfiqar" , "opera-mini" , "pandas" , "series")
 print(x[2:7]) # last item not included
 
 # access tuples item through range of indexes but some index not included
 
-x = ("banana" , "orange" , "apple" , "mangoes" , "wajahat" , "ali" , "opera-mini" , "pandas" , "series")
+x = ("banana" , "orange" , "apple" , "mangoes" , "momna" , "" , "opera-mini" , "pandas" , "series")
 print(x[:8])
 
-x = ("banana" , "orange" , "apple" , "mangoes" , "wajahat" , "ali" , "opera-mini" , "pandas" , "series")
+x = ("banana" , "orange" , "apple" , "mangoes" , "momna" , "zulfiqar" , "opera-mini" , "pandas" , "series")
 print(x[1:])
 
 # access tuples item through negative range of indexes
 
-x = ("banana" , "orange" , "apple" , "mangoes" , "wajahat" , "ali" , "opera-mini" , "pandas" , "series")
+x = ("banana" , "orange" , "apple" , "mangoes" , "momna" , "zulfiqar" , "opera-mini" , "pandas" , "series")
 print(x[-5:-1]) # -1 is not included as positive indexing
 
 # check if the item exits 
-x = ("banana" , "orange" , "apple" , "mangoes" , "wajahat" , "ali" , "opera-mini" , "pandas" , "series")
+x = ("banana" , "orange" , "apple" , "mangoes" , "momna" , "zulfiqar" , "opera-mini" , "pandas" , "series")
 if "pandas" in x:
     print("yes ,'pandas' is in x")
 
 # Changing in tuple values (* 007)
-x = ("banana" , "orange" , "apple" , "mangoes" , "wajahat" , "ali" , "opera-mini" , "pandas" , "series")
+x = ("banana" , "orange" , "apple" , "mangoes" , "momna" , "zulfiqar" , "opera-mini" , "pandas" , "series")
 print(type(x))
 y = list(x)
 print(type(y))
-y[3] = "Wajahat-Engineer"
+y[3] = "Momna-Student"
 x = tuple(y)
 print(x)
 print(type(x))
 
 # Add items in tuple values (* 007)
 
-x = ("banana" , "orange" , "apple" , "mangoes" , "wajahat" , "ali" , "opera-mini" , "pandas" , "series")
+x = ("banana" , "orange" , "apple" , "mangoes" , "momna" , "zulfiqar" , "opera-mini" , "pandas" , "series")
 print(type(x))
 y = list(x)
 print(type(y))
-y.append("wajahatatlast")
+y.append("momnaatlast")
 x = tuple(y)
 print(x)
 
 # Adding tuple to a tuple
 x = ("banana" , "orange" , "apple" , "mangoes")
-y = ("wajahatdeveloper",)
+y = ("momnadeveloper",)
 x += y
 print(x)
 
 # Removing items from a tuples 
 
-x = ("banana" , "orange" , "apple" , "mangoes" , "wajahat" , "ali" , "opera-mini" , "pandas" , "series")
+x = ("banana" , "orange" , "apple" , "mangoes" , "momna" , "zulfiqar" , "opera-mini" , "pandas" , "series")
 print(type(x))
 y = list(x)
 print(type(y))
@@ -106,14 +106,14 @@ print(x)
 print(type(x))
 
 # how to delete tuple 
-x = ("banana" , "orange" , "apple" , "mangoes" , "wajahat" , "ali" , "opera-mini" , "pandas" , "series")
+x = ("banana" , "orange" , "apple" , "mangoes" , "momna" , "zulfiqar" , "opera-mini" , "pandas" , "series")
 del x 
 
 # Packing a tuple (when we assign a value to tuple)
-x = ("Wajahat" , "ali" , "python" , "result")
+x = ("Momna" , "zulfiqar" , "python" , "result")
 
 # Unpacking a tuple (when we extract a value from tuple)
-x = ("Wajahat" , "ali" , "python" , "result")
+x = ("Momna" , "zulfiqar" , "python" , "result")
 (a , b , *c) = x
 print(a)
 print(b)

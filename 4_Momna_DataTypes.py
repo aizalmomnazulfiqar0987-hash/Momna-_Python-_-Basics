@@ -8,30 +8,30 @@ boolean types : bool
 Binary types : bytes , bytearray , memoryview'''
 
 x = 5
-y = "wajahat ali"
+y = "Momna"
 print(type(x))
 print(type(y))
 
 x = 5 #int
-x = "wajahat ali" #string
+x = "Momna" #string
 print(x)
 x = 5.0 #float
 x = 1j #complex
-x = ["wajahat","Arshad"] #list
-x = ("wajahat" , "Arshad") #tuple
+x = ["Momna","Zulfiqar"] #list
+x = ("Momna" , "Zulfiqar") #tuple
 x = range(10) #range
 print(x)
-x = {"Name" : "Wajahat" , "Age" : "20"} #dic
+x = {"Name" : "Momna" , "Age" : "19"} #dic
 x = {"apple" , "Banana" , "Orange"} #set
 x = True #bool
-x = b"wajahat" #bytes
+x = b"Momna" #bytes
 x = bytearray(5) #bytearray
 x = memoryview(bytes(5)) # memoryview
 
 
 # Setting out specific data types 
 
-x = str("wajahat ali")
+x = str("Momna")
 print(x)
 x = int(5)
 x = float(5.0)
@@ -39,7 +39,7 @@ x = complex(1j)
 x = list(("apple" , "Banana" , "Orange"))
 x = tuple(("apple" , "Banana" , "Orange"))
 x = range(10)
-x = dict(Name = "Wajahat" , Age = 20)
+x = dict(Name = "Momna" , Age = 19)
 x = set(("apple" , "Banana" , "Orange"))
 x = frozenset(("apple" , "Banana" , "Orange"))
 x = bool(2)

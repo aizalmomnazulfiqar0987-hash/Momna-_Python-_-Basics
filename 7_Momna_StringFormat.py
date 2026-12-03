@@ -1,13 +1,13 @@
 '''
 # Wrong method 
 x = 10
-y = "wajahat"
+y = "momna"
 
 txt = x + y
 print(txt) '''
 
 # Use format method for concatination
-age = 50
+age = 19
 txt = "My age is {}"
 print(txt.format(age))
 

@@ -89,8 +89,8 @@ print(not(x>3 or x<2))
 # Is 
 # Is not 
 
-x = ["Wajahat" , "Ali"]
-y = ["Wajahat" , "Ali"]
+x = ["Momna" , "Zulfiqar"]
+y = ["Momna" , "Zulfiqar"]
 z = x
 print(x is z) # it will return true because z is the same object as x.
 

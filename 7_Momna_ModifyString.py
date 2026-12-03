@@ -1,15 +1,15 @@
 
 # Upper case 
-x = "my name is wajahat and my father name is arshad"
+x = "my name is momna and my father name is zulfiqar"
 print(x.upper())
 
 #Lowercase
-x = "MY NAME IS WAJAHAT AND MY FATHER NAME IS ARSHAD"
+x = "MY NAME IS MOMNA AND MY FATHER NAME IS ZULFIQR"
 print(x.lower())
 
 # Removing Whitespace
 
-x = "   Wajahat, Ali "
+x = "   Momna, Zulfiqar "
 print(x.strip())  
 
 # Replace string 

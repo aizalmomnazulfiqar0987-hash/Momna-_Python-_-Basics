@@ -1,6 +1,6 @@
 
 '''x = 5 
-y = "Wajahat"
+y = "Momna"
 print(x)
 print(y)
 x = str(5)  # x will be "5"
@@ -12,13 +12,13 @@ print(z)
 
 # Get the type (Case-sensitive variables)
 x = 5
-y = "wajahat"
+y = "Momna"
 print(type(x))
 print(type(y))
 
 # overiding (This will executed the last entered value)
 x = 5
-x = "wajahat"
+x = "Momna"
 
 print(x) 
 
@@ -29,16 +29,16 @@ if 5 > 2:
 '''
 # legal variables Name you should learn:
 
-myvar = "wajahat"
-my_var = "wajahat"
-_myvar = "wajahat"
-_my_var = "wajahat"
-MYVAR = "wajahat"
-myVar = "wajahat"
-myVar_2 = "wajahat"
-MyVar = "wajahat"
+myvar = "Momna"
+my_var = "Momna"
+_myvar = "Momna"
+_my_var = "Momna"
+MYVAR = "Momna"
+myVar = "Momna"
+myVar_2 = "Momna"
+MyVar = "Momna"
 Myvar = 12
-my_var_ = "waj"
+my_var_ = "Momna"
 print(myvar)
 print(my_var)
 print(_myvar)
@@ -52,9 +52,9 @@ print(my_var_)
 
 '''
 # Not legal variable names:
-2myvar = "wajahat"
-my-var = "wajahat"
-my var = "wajahat" '''
+2myvar = "Momna"
+my-var = "Momna"
+my var = "Momna" '''
 
 
 '''

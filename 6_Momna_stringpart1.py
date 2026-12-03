@@ -1,13 +1,13 @@
 # Slicing a string
-a = "Wajahat Ali"
+a = "Momna Zulfiqar"
 print(a[2:5])
 
 # Slicing from start
-a = "Wajahat Ali"
+a = "Momna Zulfiqar"
 print(a[:5])
 
 # Slicing from End
-a = "Wajahat Ali"
+a = "Momna Zulfiqar"
 print(a[5:])
 
 # Negative Indexing 

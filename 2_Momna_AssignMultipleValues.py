@@ -42,18 +42,18 @@ print(z)
 
 
 # Output variables 
-y = "My name is ALI"
+y = "My name is Momna"
 print(y)
 
 x = "My"
 y = "Name"
-z = "is wajahat"
+z = "is Momna"
 
 print(x , y ,z)
 
 x = "My "
 y = "Name "
-z = "is wajahat"
+z = "is Momna"
 
 print(x + y + z)
 
